@@ -8,8 +8,6 @@ es gibt keine Broker-Verbindung, keine Zahlungsfunktion und kein echtes Geld.
 
 ![Version](https://img.shields.io/badge/version-1.1-black)
 ![Plattform](https://img.shields.io/badge/plattform-Windows%2010%2F11-black)
-![Go](https://img.shields.io/badge/Go-1.24-black)
-![Abhängigkeiten](https://img.shields.io/badge/abh%C3%A4ngigkeiten-keine-black)
 
 ---
 
