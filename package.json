@@ -1,0 +1,13 @@
+{
+  "name": "virtual-trader",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Virtual Trader – Paper Trading in CHF (Go-Programm + Web-Oberfläche)",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
